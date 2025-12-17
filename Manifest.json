@@ -1,0 +1,12 @@
+{
+    "manifest_version" : 3,
+    "version" : "1.1",
+    "name" : "Conversion helper",
+    "action" : {
+        "default_popup": "Converter.html",
+        "default_icon": "Converter.jpg"
+    }, 
+    "permissions" : [
+        "tabs"
+    ]
+}
